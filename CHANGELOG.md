@@ -1,5 +1,26 @@
 # Changelog
 
+## [1.1.2](https://github.com/devsy-org/devsy-provider-ecs/compare/v1.1.1...v1.1.2) (2026-10-23)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#41](https://github.com/devsy-org/devsy-provider-ecs/issues/41)) ([2a4b3e2](https://github.com/devsy-org/devsy-provider-ecs/commit/2a4b3e2a991c3a400f563c27632f1cc9eadbe3ba))
+
+## [1.1.1](https://github.com/devsy-org/devsy-provider-ecs/compare/v1.1.0...v1.1.1) (2026-10-23)
+
+
+### Bug Fixes
+
+* **deps:** update github.com/aws/session-manager-plugin digest to 6430675 ([#39](https://github.com/devsy-org/devsy-provider-ecs/issues/39)) ([5f543fe](https://github.com/devsy-org/devsy-provider-ecs/commit/5f543fe56baffa6d0ed571d3bee7901d63b992bf))
+
+## [1.1.0](https://github.com/devsy-org/devsy-provider-ecs/compare/v1.0.0...v1.1.0) (2026-06-26)
+
+
+### Miscellaneous Chores
+
+* release 1.1.0 ([#13](https://github.com/devsy-org/devsy-provider-ecs/issues/13)) ([ee463ce](https://github.com/devsy-org/devsy-provider-ecs/commit/ee463ce2665ee6a91b806b6a05f7051cd6c3b299))
+
 ## 1.0.0 (2026-06-25)
 
 
